@@ -1,0 +1,324 @@
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--responsive -->
+    <title>RideNow - Your Trusted Taxi Service</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <input type="checkbox" id="darkModeToggle" class="dark-mode-checkbox">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#"><i class="fa-solid fa-car-on"></i></i> SpeedyWay</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+				
+<ul class="nav justify-content-center">
+   <li class="nav-item">
+    <a class="nav-link" href="index.html">Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="feedbacks.html">Feedbacks</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="rides.html">Rides</a>
+  </li>
+   <li class="nav-item">
+    <a class="nav-link" href="drivers.html">Drivers</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="contact.html">Contact</a>
+  </li>
+<li class="nav-item">
+<label for="darkModeToggle" class="theme-toggle">
+<i class="fas fa-moon"></i>
+<i class="fas fa-sun"></i>
+</label>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+</header>
+	
+    <!-- Booking Form Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="booking-content">
+                        <h1>Book Your Ride in Minutes</h1>
+                        <p>Fast, reliable, and comfortable taxi service available 24/7. Get to your destination safely with our professional drivers.</p>
+
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="booking-form">
+                        <h3>Book Your Ride Now</h3>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Pickup Location</label>
+                                <input type="text" class="form-control" placeholder="Enter pickup address" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Drop-off Location</label>
+                                <input type="text" class="form-control" placeholder="Enter destination" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Pickup Date</label>
+                                    <input type="date" class="form-control" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Pickup Time</label>
+                                    <input type="time" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Ride Type</label>
+                                <select class="form-select" required>
+                                   
+                                    <option value="economy">Standard</option>
+                                    <option value="comfort">Comfort</option>
+                                    <option value="premium">Premium</option>
+                                    <option value="suv">BUS</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="+(961) 000 000 " required>
+                            </div>
+                            <button type="submit" class="btn btn-gradient w-100">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+	
+	
+	<!-- Our Services -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2>TOP SERVICES</h2>
+      <p>We provide premium taxi services tailored to your needs</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <!-- Service 1 -->
+      <div class="col">
+        <div class="card h-100 text-center border-0 shadow-sm p-3 service-card">
+          <div class="service-icon mb-3">
+            <i class="fa-regular fa-clock fa-3x style="color: white;"></i>
+          </div>
+          <h5 class="card-title">24/7 Availability</h5>
+          <p class="card-text">We are always ready to serve you, day or night.</p>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col">
+        <div class="card h-100 text-center border-0 shadow-sm p-3 service-card">
+         <div class="service-icon mb-3">
+         <i class="fa-solid fa-jet-fighter-up fa-3x style="color: white;"></i>
+         </div>
+         <h5 class="card-title">Airport Transfers</h5>
+         <p class="card-text">Reliable and punctual service to and from all major airports.</p>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col">
+        <div class="card h-100 text-center border-0 shadow-sm p-3 service-card">
+         <div class="service-icon mb-3">
+          <i class="fa-regular fa-address-card fa-3x style="color: white;"></i>
+          </div>
+          <h5 class="card-title">Professional Drivers</h5>
+          <p class="card-text">Our drivers are vetted, trained, and committed to your safety and comfort.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="ride-type-section" id="rides">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2>CHOOSE YOUR RIDE TYPE</h2>
+      <p>Select the perfect ride for your journey.</p>
+    </div>
+	<div class="row">
+	 <div class="col-lg-3 col-md-6 mb-4">
+	 <div class="ride-type-card">
+	 <div class="ride-image">
+	 <div class="ride-icon-large"></div>
+	 </div>
+	 <h4>Standard</h4>
+	 <p>Economical and reliable for quick city navigation.</p>
+	 <ul class="ride-features">
+	 <li><i class="fas fa-user"></i> 1-3 Passengers </li>
+	  <li><i class="fas fa-suitcase"></i>2 Bags</li>
+	  <li><i class="fas fa-dollar-sign"></i> Most Affordable </li>
+	 </ul>
+	 <div class="price-tag">From 8$</div>
+	 <button class="btn btn-outline-gradient">Select</button>
+	 </div>
+	 </div>
+	 
+	 <div class="col-lg-3 col-md-6 mb-4">
+	 <div class="ride-type-card">
+	 <div class="ride-image">
+	 <div class="ride-icon-large"></div>
+	 </div>
+	 <h4>Comfort</h4>
+	 <p>Extra space and comfort for a better experience.</p>
+	 <ul class="ride-features">
+	 <li><i class="fas fa-user"></i> 1-4 Passengers </li>
+	  <li><i class="fas fa-suitcase"></i>3 Bags</li>
+	  <li><i class="fa-solid fa-star"></i>Premium comfort</li>
+	 </ul>
+	 <div class="price-tag">From 12$</div>
+	 <button class="btn btn-outline-gradient">Select</button>
+	 </div>
+	 </div>
+	 
+	 <div class="col-lg-3 col-md-6 mb-4">
+	 <div class="ride-type-card">
+	 <div class="ride-image">
+	 <div class="ride-icon-large"></div>
+	 </div>
+	 <h4>Premium</h4>
+	 <p>Luxury vehicles for special occasions.</p>
+	 <ul class="ride-features">
+	 <li><i class="fas fa-user"></i> 1-4 Passengers </li>
+	  <li><i class="fas fa-suitcase"></i>3 Bags</li>
+	  <li><i class="fa-solid fa-crown"></i> Luxury cars </li>
+	 </ul>
+	 <div class="price-tag">From 20$</div>
+	 <button class="btn btn-outline-gradient">Select</button>
+	 </div>
+	 </div>
+	 
+	 <div class="col-lg-3 col-md-6 mb-4">
+	 <div class="ride-type-card">
+	 <div class="ride-image">
+	 <div class="ride-icon-large"></div>
+	 </div>
+	 <h4>Bus</h4>
+	 <p>Spacious rides for groups and families.</p>
+	 <ul class="ride-features">
+	 <li><i class="fas fa-user"></i> 1-9 Passengers </li>
+	  <li><i class="fas fa-suitcase"></i>5 Bags</li>
+	  <li><i class="fa-solid fa-people-group"></i>Group travel</li>
+	 </ul>
+	 <div class="price-tag">From 25$</div>
+	 <button class="btn btn-outline-gradient">Select</button>
+	 </div>
+	 </div>
+	 
+	 <section class="feedback-section">
+<div class="container">
+<div class="section-header text-center">
+<h2>Customer Feedback</h2>
+<p>What our customers says about us</p>
+</div>
+<div class="row">
+<div class="col-lg-4 col-md-6 mb-4">
+<div class="feedback-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p class="feedback-text">Excellent service! The driver was professional, the car was clean, and I arrived on time. Highly recommend RideNow for airport transfers."</p>
+<div class="customer-info">
+<div class="customer-avatar">
+<i class="fas fa-user"></i>
+</div>
+<div class="customer-details">
+<h5>Sara</h5>
+<span>Business Executive</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6 mb-4">
+<div class="feedback-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p class="feedback-text">Perfect for family trips! The SUV option was spacious and comfortable for all of us. Driver was patient and helped with our luggage."</p>
+<div class="customer-info">
+<div class="customer-avatar">
+<i class="fas fa-user"></i>
+</div>
+<div class="customer-details">
+<h5>Jad</h5>
+<span>Parent of 3</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6 mb-4">
+<div class="feedback-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p class="feedback-text">"Booked a premium ride for my anniversary dinner. The luxury car and professional service made the evening extra special. Thank you!"</p>
+<div class="customer-info">
+<div class="customer-avatar">
+<i class="fas fa-user"></i>
+</div>
+<div class="customer-details">
+<h5>Jessica</h5>
+<span>Software engineer</span>
+</div>
+</div>
+</div>
+</div>	 
+	 
+    
+<footer id="contact">
+<div class="container">
+<div class="row">
+
+<h4 class="footer-title"><i class="fa-solid fa-taxi"></i>SpeedyWay</h4>
+<p class="footer-descreption">Your trusted taxi service provider.Safe ,reliable, and comfortable rides available 24/4.</p>
+<div class="social-links">
+<a href="#"><i class="fa-brands fa-facebook"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+<hr class="footer-divider">
+<div class="footer-bottom">
+ <p><i class="fa-regular fa-copyright"></i> 2025 RideNow.Dima_hayek  All rights reserved . </p>
+<p>Made with <i class="fa-chisel fa-regular fa-heart"></i> for better transportation</p>
+</div>
+</div?
+</footer>			
